@@ -22,6 +22,7 @@ jobs:
           brew link libtool || true
           python -m pip install --upgrade pip
           python -m pip install kivy-ios
+          python -m pip install cython==0.29.37
 
       - name: Compile Python and Kivy for iOS (slow)
         run: toolchain build python3 kivy
